@@ -3,6 +3,12 @@ Afetharita.com is a map-based web application for helping disaster victims. This
 
 This wiki contains the technical descriptions for afetharita. You can use it as a guide to contribute and use it easily. 
 
+## Essential Features
+
+### Data Sources
+
+### Layers
+
 ## Want to contribute?
 
 See the CONTRIBUTING.MD
