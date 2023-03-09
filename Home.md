@@ -1,5 +1,5 @@
 ## Overview
-Afetharita.com is an open-source disaster web application. This app's primary purpose is to find the help locations on the map. It also supports different data sources which are easy to add later.
+Afetharita.com is an open-source disaster map web application. This app's primary purpose is to find the help locations on the map. It also supports different data sources which are easy to add later.
 
 This wiki contains the technical descriptions for afetharita. You can use it as a guide to contribute and use it easily. 
 
